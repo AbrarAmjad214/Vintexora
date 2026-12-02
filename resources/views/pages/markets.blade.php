@@ -45,11 +45,12 @@
       </div>
       <div class="div-grid cols-2 reveal">
         @foreach ($markets as $market)
-          <article class="div-card">
+          @php $slugMap = ['AE' => 'uae', 'US' => 'usa', 'GB' => 'uk', 'CA' => 'canada']; @endphp
+          <a class="div-card" href="{{ route('markets.show', $slugMap[$market['code']]) }}">
             <small>{{ $market['code'] }} · {{ $market['hreflang'] }}</small>
             <h3>{{ $market['name'] }}</h3>
-            <p>{{ $market['cities'] }}. Web, e-commerce, POS, SEO, ads, apps, automation and QA scoped for how this market actually searches and pays.</p>
-          </article>
+            <p>{{ $market['cities'] }}. Web, e-commerce, POS, SEO, ads, apps, automation and QA scoped for how this market actually searches and pays. See local defaults →</p>
+          </a>
         @endforeach
       </div>
     </div>

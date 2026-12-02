@@ -14,11 +14,15 @@
           @foreach (config('vintexora.services') as $item)
             <a href="{{ route('services.show', $item['slug']) }}" class="{{ request()->is('services/'.$item['slug']) ? 'is-on' : '' }}">{{ $item['nav'] }}</a>
           @endforeach
+          @foreach (config('catalog.more_services') as $item)
+            <a href="{{ route('services.show', $item['slug']) }}" class="{{ request()->is('services/'.$item['slug']) ? 'is-on' : '' }}">{{ $item['nav'] }}</a>
+          @endforeach
         </div>
       </div>
-      <a href="{{ url('/#engines') }}">How We Work</a>
-      <a href="{{ url('/#pricing') }}">Packages</a>
-      <a href="{{ route('markets') }}" class="{{ request()->routeIs('markets') ? 'is-on' : '' }}">Markets</a>
+      <a href="{{ route('hire.index') }}" class="{{ request()->is('hire*', 'engagement*') ? 'is-on' : '' }}">Hire Talent</a>
+      <a href="{{ route('industries.index') }}" class="{{ request()->is('industries*') ? 'is-on' : '' }}">Industries</a>
+      <a href="{{ route('pricing') }}" class="{{ request()->routeIs('pricing') ? 'is-on' : '' }}">Pricing</a>
+      <a href="{{ route('markets') }}" class="{{ request()->is('markets*') ? 'is-on' : '' }}">Markets</a>
       <a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'is-on' : '' }}">About</a>
       <a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'is-on' : '' }}">Contact</a>
       <a href="#audit" class="btn btn-primary menu-cta">Get My Free Growth Audit</a>

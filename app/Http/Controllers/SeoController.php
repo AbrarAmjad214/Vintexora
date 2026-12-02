@@ -41,6 +41,28 @@ TXT;
             ];
         }
 
+        foreach (config('catalog.more_services') as $s) {
+            $urls[] = ['loc' => route('services.show', $s['slug']), 'changefreq' => 'weekly', 'priority' => '0.85'];
+        }
+        foreach (['pricing', 'how', 'technologies', 'hire.index', 'industries.index'] as $name) {
+            $urls[] = ['loc' => route($name), 'changefreq' => 'monthly', 'priority' => '0.8'];
+        }
+        foreach (['terms', 'cookies'] as $name) {
+            $urls[] = ['loc' => route($name), 'changefreq' => 'yearly', 'priority' => '0.3'];
+        }
+        foreach (array_keys(config('catalog.country_pages')) as $key) {
+            $urls[] = ['loc' => route('markets.show', $key), 'changefreq' => 'monthly', 'priority' => '0.85'];
+        }
+        foreach (config('catalog.hire') as $r) {
+            $urls[] = ['loc' => route('hire.show', $r['slug']), 'changefreq' => 'monthly', 'priority' => '0.7'];
+        }
+        foreach (config('catalog.engagement') as $e) {
+            $urls[] = ['loc' => route('engagement.show', $e['slug']), 'changefreq' => 'monthly', 'priority' => '0.75'];
+        }
+        foreach (config('catalog.industries') as $i) {
+            $urls[] = ['loc' => route('industries.show', $i['slug']), 'changefreq' => 'monthly', 'priority' => '0.75'];
+        }
+
         $xml = view('sitemap', [
             'urls' => $urls,
             'lastmod' => now()->toDateString(),

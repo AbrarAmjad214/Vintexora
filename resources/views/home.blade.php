@@ -104,7 +104,7 @@
     <div class="wrap split">
       <div class="split-aside reveal">
         <div class="eyebrow">Who we serve</div>
-        <h2>Built for the businesses that run the UAE economy</h2>
+        <h2>Built for the businesses that drive local economies worldwide</h2>
         <p>Retail counters, restaurant kitchens, clinic front desks and B2B sales teams don't need the same tools — so we don't sell them the same package.</p>
         <a href="#audit" class="btn btn-primary">Find my fit — free audit</a>
       </div>
@@ -135,7 +135,7 @@
     <div class="wrap">
       <div class="section-head center reveal">
         <div class="eyebrow">What we do</div>
-        <h2>Nine service divisions. <span class="grad-text">One accountable partner.</span></h2>
+        <h2>Fifteen service divisions. <span class="grad-text">One accountable partner.</span></h2>
         <p>Pick one to start, add the rest when growth asks for it. Same team, same reporting, same contract.</p>
       </div>
       @php
@@ -149,10 +149,16 @@
           'ai-business-automation' => '<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M2 13h3M19 13h3"/>',
           'software-quality-assurance' => '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
           'pos-solutions' => '<rect x="4" y="3" width="16" height="12" rx="2"/><path d="M8 19h8M12 15v4M8 7h8M8 10h5"/>',
+          'custom-software-development' => '<path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',
+          'ui-ux-design' => '<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+          'cyber-security' => '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+          'devops-cloud' => '<path d="M18 10a6 6 0 0 0-11.6-1.5A4.5 4.5 0 0 0 7 18h11a4 4 0 0 0 0-8z"/>',
+          'product-engineering-mvp' => '<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-5c0 3-1 8-5 11a22 22 0 0 1-4 2z"/>',
+          'data-analytics' => '<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
         ];
       @endphp
       <div class="svc-grid">
-        @foreach (config('vintexora.services') as $svc)
+        @foreach (array_merge(config('vintexora.services'), config('catalog.more_services')) as $svc)
           <a class="svc-card reveal" href="{{ route('services.show', $svc['slug']) }}" data-tilt>
             <div class="svc-top">
               <span class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">{!! $svcIcons[$svc['slug']] ?? '' !!}</svg></span>
@@ -427,6 +433,30 @@
     </div>
   </section>
 
+  <!-- ============ HIRE / ENGAGEMENT ============ -->
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Hire &amp; engage</div>
+        <h2>Need people, not just a project?</h2>
+        <p>Add engineers to your team, get a dedicated team, or fix scope and price. Pick the model that fits how you work.</p>
+      </div>
+      <div class="svc-grid">
+        @foreach (config('catalog.engagement') as $e)
+          <a class="svc-card reveal" href="{{ route('engagement.show', $e['slug']) }}">
+            <h3>{{ $e['title'] }}</h3>
+            <p>{{ $e['short'] }}</p>
+            <span class="svc-more">Learn more <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        @endforeach
+      </div>
+      <div class="center-cta reveal">
+        <a href="{{ route('hire.index') }}" class="btn btn-ghost">Browse roles &amp; stacks</a>
+        <a href="{{ route('industries.index') }}" class="btn btn-ghost">Industries</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ LOCATIONS ============ -->
   <section class="section">
     <div class="wrap">
@@ -437,7 +467,8 @@
       </div>
       <div class="loc-grid">
         @foreach (config('seo.markets') as $m)
-          <a class="loc-card reveal" href="{{ route('markets') }}">
+          @php $slugMap = ['AE' => 'uae', 'US' => 'usa', 'GB' => 'uk', 'CA' => 'canada']; @endphp
+          <a class="loc-card reveal" href="{{ route('markets.show', $slugMap[$m['code']]) }}">
             <span class="loc-code">{{ $m['code'] }}</span>
             <h3>{{ $m['name'] }}</h3>
             <p>{{ $m['cities'] }}</p>
@@ -467,7 +498,7 @@
           <p>Website and ad-driven leads typically start within 2–4 weeks. SEO compounds over 3–6 months and becomes your lowest-cost channel long term.</p>
         </details>
         <details class="faq-item">
-          <summary>Do I need all nine services, or can I start with one?</summary>
+          <summary>Do I need every service, or can I start with one?</summary>
           <p>Start with whatever your business needs most — a website, a POS system, or a marketing engine. Most clients add services as growth demands it.</p>
         </details>
         <details class="faq-item">
