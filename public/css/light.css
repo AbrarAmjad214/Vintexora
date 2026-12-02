@@ -316,3 +316,68 @@ header.is-scrolled{background:rgba(255,255,255,0.97) !important;box-shadow:0 14p
 .brand img,.footer-brand img{width:auto !important;height:34px !important;max-width:none;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(106,75,255,0.28)) !important;}
 .footer-brand img{filter:drop-shadow(0 0 12px rgba(139,107,255,0.55)) !important;}
 .brand{gap:12px;}
+
+
+/* =====================================================================
+   FIXES — dark-scope tokens, invisible text, form, mobile
+   ===================================================================== */
+
+/* Dark scope must also redefine the soft backgrounds, otherwise cards inside
+   the hero/dark bands render white with white text. */
+:is(main > .hero, .sec-dark, .audit-section, .cine-hero){
+  --bg:#0c0e2a;--bg-soft:#1b2058;--surface-2:#222872;
+}
+
+/* Marketing hero dashboard */
+.pg-mkt .dash-frame{background:rgba(24,30,84,0.82);border-color:rgba(255,255,255,0.16);}
+.pg-mkt .kpi{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.12);}
+.pg-mkt .kpi b{color:#fff;}
+.pg-mkt .kpi small{color:var(--cyan-soft);font-size:11px;}
+.pg-mkt .kpi span{color:#c9cfee;font-size:13px;}
+.pg-mkt .dash-top em{color:#c9cfee;}
+.pg-mkt .dash-frame .metric-chip.mc-1{top:8px;right:12px;background:rgba(56,200,255,0.14);border-color:rgba(56,200,255,0.4);color:var(--cyan-soft);box-shadow:none;padding:6px 11px;}
+
+/* Step numbers and orbit: visible on light sections */
+.process-num{background:var(--grad);border:0;color:#fff;font-weight:600;}
+.orbit-core{color:#fff;}
+.orbit span{background:#fff;color:var(--cyan-soft);}
+.orbit{border-color:rgba(20,26,80,0.25);}
+
+/* Comparison table never overflows */
+.compare-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.compare-wrap table{min-width:560px;}
+
+/* Marquee must never cause horizontal scroll */
+.marquee{overflow:hidden !important;max-width:100vw;}
+
+/* Buttons: no monospace */
+.btn,.btn-primary,.btn-ghost,.nav-links .menu-cta{font-family:'Inter',sans-serif !important;letter-spacing:0;font-weight:600;}
+
+/* ---- Audit form: compact, 2-column ---- */
+.audit-form{padding:28px !important;}
+.audit-form .field{margin-bottom:14px;}
+.audit-form .field-row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;}
+.audit-form .field label{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;margin-bottom:6px;color:#12163a !important;}
+.audit-form .field label em{font-style:normal;font-weight:400;color:#6b7197;}
+.audit-form .field input,.audit-form .field select{padding:11px 13px;font-size:15px;border-radius:10px;}
+.audit-form .field textarea{min-height:64px;height:64px;padding:11px 13px;font-size:15px;border-radius:10px;resize:vertical;}
+.audit-form .field select{background-image:linear-gradient(45deg,transparent 50%,#6b7197 50%),linear-gradient(135deg,#6b7197 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px;}
+.audit-form .btn-block{width:100%;min-height:48px;}
+.audit-form .form-trust{margin-top:12px;font-size:13px;gap:4px 14px;}
+.audit-form .form-trust span{color:#4f5683;}
+
+/* ---- Mobile ---- */
+@media (max-width:900px){
+  .hero-visual{display:none !important;}
+  .h3d-stage,.hero .h3d-wrap{display:none !important;}
+}
+@media (max-width:760px){
+  body{font-size:16px;}
+  p,li,td,th,small,span,label,summary,.eyebrow,.proof-chip,.process-step p,.mosaic p,.kpi span,.kpi small,.marquee-track,.breadcrumb{font-size:max(14px,1em);}
+  .nav-links a,.drop-trigger,.serve-link,.hm-link,a.proof-chip,.footer-col a,.breadcrumb a{min-height:44px;display:inline-flex;align-items:center;}
+  .btn{min-height:48px;}
+  .audit-form .field-row{grid-template-columns:1fr;}
+  .audit-form{padding:20px 16px !important;}
+  .process-track.cols-4,.mosaic{grid-template-columns:1fr !important;}
+  .mosaic article{grid-column:auto !important;}
+}

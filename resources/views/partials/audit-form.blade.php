@@ -18,24 +18,28 @@
     <div class="form-flash err">Please check the highlighted fields and try again.</div>
   @endif
 
-  <div class="field">
-    <label for="{{ $idPrefix }}-name">Name</label>
-    <input id="{{ $idPrefix }}-name" name="name" type="text" value="{{ old('name') }}" placeholder="Your full name" required>
-    @error('name')<span class="field-error">{{ $message }}</span>@enderror
+  <div class="field-row">
+    <div class="field">
+      <label for="{{ $idPrefix }}-name">Name</label>
+      <input id="{{ $idPrefix }}-name" name="name" type="text" value="{{ old('name') }}" placeholder="Your full name" autocomplete="name" required>
+      @error('name')<span class="field-error">{{ $message }}</span>@enderror
+    </div>
+    <div class="field">
+      <label for="{{ $idPrefix }}-email">Email</label>
+      <input id="{{ $idPrefix }}-email" name="email" type="email" value="{{ old('email') }}" placeholder="you@company.com" autocomplete="email" required>
+      @error('email')<span class="field-error">{{ $message }}</span>@enderror
+    </div>
   </div>
-  <div class="field">
-    <label for="{{ $idPrefix }}-email">Email</label>
-    <input id="{{ $idPrefix }}-email" name="email" type="email" value="{{ old('email') }}" placeholder="you@company.ae" required>
-    @error('email')<span class="field-error">{{ $message }}</span>@enderror
-  </div>
-  <div class="field">
-    <label for="{{ $idPrefix }}-whatsapp">WhatsApp</label>
-    <input id="{{ $idPrefix }}-whatsapp" name="whatsapp" type="tel" value="{{ old('whatsapp') }}" placeholder="+971 XX XXX XXXX">
-    @error('whatsapp')<span class="field-error">{{ $message }}</span>@enderror
-  </div>
-  <div class="field">
-    <label for="{{ $idPrefix }}-business">Business name</label>
-    <input id="{{ $idPrefix }}-business" name="business" type="text" value="{{ old('business') }}" placeholder="Your company">
+  <div class="field-row">
+    <div class="field">
+      <label for="{{ $idPrefix }}-whatsapp">WhatsApp <em>(optional)</em></label>
+      <input id="{{ $idPrefix }}-whatsapp" name="whatsapp" type="tel" value="{{ old('whatsapp') }}" placeholder="+971 50 000 0000" autocomplete="tel">
+      @error('whatsapp')<span class="field-error">{{ $message }}</span>@enderror
+    </div>
+    <div class="field">
+      <label for="{{ $idPrefix }}-business">Business <em>(optional)</em></label>
+      <input id="{{ $idPrefix }}-business" name="business" type="text" value="{{ old('business') }}" placeholder="Company name" autocomplete="organization">
+    </div>
   </div>
   <div class="field">
     <label for="{{ $idPrefix }}-service">What do you need?</label>
@@ -49,13 +53,13 @@
     </select>
   </div>
   <div class="field">
-    <label for="{{ $idPrefix }}-message">Biggest challenge</label>
-    <textarea id="{{ $idPrefix }}-message" name="message" rows="4" placeholder="What is leaking — leads, site, till, ads, or all of it?">{{ old('message') }}</textarea>
+    <label for="{{ $idPrefix }}-message">Biggest challenge <em>(optional)</em></label>
+    <textarea id="{{ $idPrefix }}-message" name="message" rows="2" placeholder="Low leads, slow site, POS issues, weak ads...">{{ old('message') }}</textarea>
   </div>
   <button type="submit" class="btn btn-primary btn-block">{{ $submit ?? 'Claim My Free Audit' }}</button>
   <p class="form-trust">
-    <span>✓ Free, no obligation</span>
-    <span>✓ Reply within 48 hours</span>
-    <span>✓ Your details stay private</span>
+    <span>✓ Free</span>
+    <span>✓ Reply in 48 hours</span>
+    <span>✓ Private</span>
   </p>
 </form>

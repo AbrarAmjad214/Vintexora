@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="{{ asset('css/motion.css') }}">
 <link rel="stylesheet" href="{{ asset('css/chrome.css') }}">
 <link rel="stylesheet" href="{{ asset('css/ventix.css') }}?v=6">
-<link rel="stylesheet" href="{{ asset('css/light.css') }}?v=10">
+<link rel="stylesheet" href="{{ asset('css/light.css') }}?v=11">
 </head>
 <body>
 @include('partials.site-header')
