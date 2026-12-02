@@ -28,7 +28,7 @@
         </ul>
         <div class="hero-stats">
           <div>
-            <div class="hero-stat-num" data-count="9">0</div>
+            <div class="hero-stat-num" data-count="15">0</div>
             <div class="hero-stat-label">Service divisions<br>under one roof</div>
           </div>
           <div>
@@ -68,7 +68,7 @@
           </div>
           <div class="h3d-card c3">
             <small>POS</small>
-            <b>VAT-ready tills</b>
+            <b>Tax-ready tills</b>
             <span class="ok">● Synced with store</span>
           </div>
           <div class="h3d-card c4">
@@ -94,13 +94,13 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Web Design</span><span>Shopify</span><span>VAT POS</span><span>Local SEO</span><span>Google Ads</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
-      <span>Web Design</span><span>Shopify</span><span>VAT POS</span><span>Local SEO</span><span>Google Ads</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
+      <span>Web Design</span><span>Shopify</span><span>POS Systems</span><span>Local SEO</span><span>Google Ads</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
+      <span>Web Design</span><span>Shopify</span><span>POS Systems</span><span>Local SEO</span><span>Google Ads</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
     </div>
   </div>
 
   <!-- ============ WHO WE SERVE ============ -->
-  <section class="section" id="who">
+  <section class="section sec-white" id="who">
     <div class="wrap split">
       <div class="split-aside reveal">
         <div class="eyebrow">Who we serve</div>
@@ -111,14 +111,14 @@
       <div class="serve-grid">
         @php
           $industries = [
-            ['Retail & E-Commerce', 'Stores that sell online and manage stock in-store, in sync.', 'ecommerce-solutions', 'Retail solutions', '<circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L22 7H6"/>'],
-            ['F&B & Hospitality', 'POS, kitchen displays and online ordering that survive a Friday night rush.', 'pos-solutions', 'F&B solutions', '<path d="M4 3v18M4 8h3a2 2 0 0 0 2-2V3M11 3v18M15 3v9a3 3 0 0 0 3 3v6M18 3v6"/>'],
-            ['Healthcare & Pharmacy', 'Compliant, VAT-ready billing and booking systems for clinics and pharmacies.', 'pos-solutions', 'Healthcare solutions', '<path d="M12 21s-7-4.35-9.5-8.5C.7 8.9 2.4 5 6 5c2 0 3.3 1 4 2.3C10.7 6 12 5 14 5c3.6 0 5.3 3.9 3.5 7.5C19 16.65 12 21 12 21z"/>'],
-            ['Corporate & Professional', 'Websites, branding and lead generation for firms selling to other businesses.', 'web-design-development', 'Corporate solutions', '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'],
+            ['Retail & E-Commerce', 'Stores that sell online and manage stock in-store, in sync.', 'retail-ecommerce', 'Retail solutions', '<circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L22 7H6"/>'],
+            ['F&B & Hospitality', 'POS, kitchen displays and online ordering that survive a Friday night rush.', 'restaurants-hospitality', 'F&B solutions', '<path d="M4 3v18M4 8h3a2 2 0 0 0 2-2V3M11 3v18M15 3v9a3 3 0 0 0 3 3v6M18 3v6"/>'],
+            ['Healthcare & Pharmacy', 'Privacy-aware booking, billing and pharmacy systems for clinics.', 'healthcare', 'Healthcare solutions', '<path d="M12 21s-7-4.35-9.5-8.5C.7 8.9 2.4 5 6 5c2 0 3.3 1 4 2.3C10.7 6 12 5 14 5c3.6 0 5.3 3.9 3.5 7.5C19 16.65 12 21 12 21z"/>'],
+            ['Corporate & Professional', 'Websites, branding and lead generation for firms selling to other businesses.', 'professional-services', 'Corporate solutions', '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'],
           ];
         @endphp
         @foreach ($industries as $i => [$title, $text, $slug, $link, $icon])
-          <a class="serve-card reveal" href="{{ route('services.show', $slug) }}">
+          <a class="serve-card reveal" href="{{ route('industries.show', $slug) }}">
             <span class="serve-no">0{{ $i + 1 }}</span>
             <div class="serve-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">{!! $icon !!}</svg></div>
             <h3>{{ $title }}</h3>
@@ -131,7 +131,7 @@
   </section>
 
   <!-- ============ SERVICES GRID ============ -->
-  <section class="section" id="services" style="padding-top:0;">
+  <section class="section sec-tint" id="services">
     <div class="wrap">
       <div class="section-head center reveal">
         <div class="eyebrow">What we do</div>
@@ -178,7 +178,7 @@
   </section>
 
   <!-- ============ THREE ENGINES ============ -->
-  <section class="section" id="engines">
+  <section class="section sec-dark" id="engines">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">How we grow your business</div>
@@ -189,17 +189,17 @@
         <article class="story-panel">
           <div>
             <div class="story-kicker">ENGINE 01 · BUILD</div>
-            <h3>Websites, stores &amp; apps that take UAE money</h3>
+            <h3>Websites, stores &amp; apps built for how your market pays</h3>
             <p>Mobile-first, WhatsApp-ready, impatient with slow loads. WordPress, Shopify or custom — pointed at the same catalogue your POS will use.</p>
             <ul class="reveal" style="margin-top:16px;color:var(--muted);font-size:14px;">
               <li>Conversion-first UI, not a recycled theme</li>
-              <li>UAE gateways and VAT on the invoice</li>
+              <li>Local gateways, tax and currency per market</li>
               <li>Hosting and speed in the same team</li>
             </ul>
           </div>
           <div class="story-visual">
             <div class="serp">
-              <div class="serp-row win"><small>yourbusiness.ae · 0.8s</small><b>Book a visit · Dubai</b><span>WhatsApp + VAT-ready checkout above the fold.</span></div>
+              <div class="serp-row win"><small>yourbusiness.com · 0.8s</small><b>Book a visit</b><span>Local payments + tax-ready checkout above the fold.</span></div>
               <div class="serp-row"><small>template.site</small><b>Welcome to our website</b><span>Still loading. Visitor is gone.</span></div>
             </div>
           </div>
@@ -208,11 +208,11 @@
           <div>
             <div class="story-kicker">ENGINE 02 · GROW</div>
             <h3>SEO, ads &amp; social on one scoreboard</h3>
-            <p>UAE search mixes English, neighbourhood names and “near me”. We buy and earn demand that sales can close — landing pages in the same sprint as the campaign.</p>
+            <p>Local search mixes brand names, neighbourhoods and “near me”, and it differs in Dubai, London, Toronto and Texas. We buy and earn demand that sales can close — landing pages in the same sprint as the campaign.</p>
           </div>
           <div class="story-visual">
             <div class="ad-kpis">
-              <div><small>SEARCH CPA</small><b>AED 42</b></div>
+              <div><small>SEARCH CPA (EXAMPLE)</small><b>42</b></div>
               <div><small>LOCAL PACK</small><b>3 / 3</b></div>
               <div><small>META HOOK</small><b>V3 win</b></div>
               <div><small>PIPELINE</small><b>On</b></div>
@@ -223,7 +223,7 @@
           <div>
             <div class="story-kicker">ENGINE 03 · OPERATE</div>
             <h3>POS, automation &amp; IT that survive Friday</h3>
-            <p>VAT-compliant tills, grounded chatbots, backups you have restored on purpose. Growth means nothing if the back end drops the ball at 11pm.</p>
+            <p>Tax-ready tills, grounded chatbots, backups you have restored on purpose. Growth means nothing if the back end drops the ball at 11pm.</p>
           </div>
           <div class="story-visual">
             <div class="chat-sim">
@@ -251,14 +251,14 @@
           <p>Your website, store, POS, ads and IT sit with one team. When something breaks, there is one number to call — and nobody can blame the other agency.</p>
         </div>
         <div class="bento-card reveal" data-tilt>
-          <div class="why-num" data-count="9">0</div>
+          <div class="why-num" data-count="15">0</div>
           <h3>Service divisions</h3>
           <p>Under a single contract and one monthly report.</p>
         </div>
         <div class="bento-card reveal" data-tilt>
-          <div class="why-num mono">VAT</div>
-          <h3>Compliant by default</h3>
-          <p>POS and billing that finance can close the month with.</p>
+          <div class="why-num mono">Tax</div>
+          <h3>Compliance-aware by default</h3>
+          <p>VAT, sales tax and privacy rules planned per country, confirmed with your accountant.</p>
         </div>
         <div class="bento-card wide reveal" data-tilt>
           <div class="why-num mono">Local-first</div>
@@ -270,7 +270,7 @@
   </section>
 
   <!-- ============ PROCESS ============ -->
-  <section class="section" id="process">
+  <section class="section sec-white" id="process">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">The Ventixora method</div>
@@ -307,7 +307,7 @@
   </section>
 
   <!-- ============ COMPARISON ============ -->
-  <section class="section" style="padding-top:0;">
+  <section class="section sec-tint">
     <div class="wrap">
       <div class="section-head center reveal">
         <div class="eyebrow">The difference</div>
@@ -316,7 +316,7 @@
       @php
         $compare = [
           ['Website + marketing + POS', 'One team, one strategy', 'Three vendors, no coordination'],
-          ['VAT compliance', 'Built in by default', 'Often an afterthought'],
+          ['Tax & compliance', 'Planned per country', 'Often an afterthought'],
           ['Response time', 'Dedicated support plan', '"I\'ll get to it"'],
           ['Reporting', 'Tied to leads and sales', 'Likes and impressions'],
           ['Contracts', 'Monthly, no lock-in', 'Varies, often rigid'],
@@ -350,7 +350,7 @@
   </section>
 
   <!-- ============ FREE AUDIT CONTENTS ============ -->
-  <section class="section" id="results" style="padding-top:0;">
+  <section class="section sec-white" id="results">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Your free growth audit</div>
@@ -374,7 +374,7 @@
           <div class="a3-num">03</div>
           <div class="a3-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
           <h3>Store, POS &amp; operations</h3>
-          <p>Stock sync, VAT on the invoice, and the manual steps slowing your team down.</p>
+          <p>Stock sync, tax on the invoice, and the manual steps slowing your team down.</p>
         </article>
         <article class="audit3d reveal" data-tilt>
           <div class="a3-num">04</div>
@@ -390,7 +390,7 @@
   </section>
 
   <!-- ============ PRICING ============ -->
-  <section class="section" id="pricing">
+  <section class="section sec-tint" id="pricing">
     <div class="wrap">
       <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
         <div class="eyebrow">Packages</div>
@@ -434,7 +434,7 @@
   </section>
 
   <!-- ============ HIRE / ENGAGEMENT ============ -->
-  <section class="section" style="padding-top:0;">
+  <section class="section sec-white">
     <div class="wrap">
       <div class="section-head center reveal">
         <div class="eyebrow">Hire &amp; engage</div>
@@ -457,8 +457,56 @@
     </div>
   </section>
 
+  <!-- ============ STACK, SECTORS & METHOD ============ -->
+  <section class="section sec-tint">
+    <div class="wrap">
+      <div class="hm-grid reveal">
+        <article class="hm-card">
+          <span class="hm-kicker">Hire talent</span>
+          <h3>Roles and stacks you can add this month</h3>
+          <div class="hm-chips">
+            @foreach (collect(config('catalog.hire'))->take(8) as $r)
+              <a class="hm-chip" href="{{ route('hire.show', $r['slug']) }}">{{ $r['title'] }}</a>
+            @endforeach
+          </div>
+          <a class="hm-link" href="{{ route('hire.index') }}">All roles and stacks →</a>
+        </article>
+        <article class="hm-card">
+          <span class="hm-kicker">Industries</span>
+          <h3>Sector context before code</h3>
+          <div class="hm-chips">
+            @foreach (config('catalog.industries') as $ind)
+              <a class="hm-chip" href="{{ route('industries.show', $ind['slug']) }}">{{ $ind['title'] }}</a>
+            @endforeach
+          </div>
+          <a class="hm-link" href="{{ route('industries.index') }}">All industries →</a>
+        </article>
+        <article class="hm-card">
+          <span class="hm-kicker">Technologies</span>
+          <h3>The right stack, not the fashionable one</h3>
+          <div class="hm-chips">
+            @foreach (['React', 'Next.js', 'Laravel', 'Node.js', 'Python', 'Flutter', 'Shopify', 'AWS', 'Azure', 'Docker', 'PostgreSQL', 'Figma'] as $t)
+              <span class="hm-chip">{{ $t }}</span>
+            @endforeach
+          </div>
+          <a class="hm-link" href="{{ route('technologies') }}">Full technology list →</a>
+        </article>
+        <article class="hm-card">
+          <span class="hm-kicker">How we work</span>
+          <h3>Written scope, visible progress, agreed sign-off</h3>
+          <div class="hm-chips">
+            @foreach (config('catalog.method') as $i => $st)
+              <span class="hm-chip">{{ $i + 1 }} · {{ $st['title'] }}</span>
+            @endforeach
+          </div>
+          <div class="hm-links"><a class="hm-link" href="{{ route('how') }}">See the method →</a><a class="hm-link" href="{{ route('pricing') }}">Pricing models →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ LOCATIONS ============ -->
-  <section class="section">
+  <section class="section sec-white">
     <div class="wrap">
       <div class="section-head center reveal">
         <div class="eyebrow">Where we work</div>
@@ -480,7 +528,7 @@
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section class="section" id="faq" style="padding-top:0;">
+  <section class="section sec-tint" id="faq">
     <div class="wrap split">
       <div class="split-aside reveal">
         <div class="eyebrow">FAQ</div>
@@ -495,23 +543,23 @@
       <div class="faq-list reveal">
         <details class="faq-item" open>
           <summary>How long before I see results?</summary>
-          <p>Website and ad-driven leads typically start within 2–4 weeks. SEO compounds over 3–6 months and becomes your lowest-cost channel long term.</p>
+          <p>Timing depends on your market, budget and starting point. Paid campaigns can produce enquiries within weeks, while SEO usually takes several months to compound. We give a written estimate after the free audit and never promise a guaranteed result.</p>
         </details>
         <details class="faq-item">
           <summary>Do I need every service, or can I start with one?</summary>
           <p>Start with whatever your business needs most — a website, a POS system, or a marketing engine. Most clients add services as growth demands it.</p>
         </details>
         <details class="faq-item">
-          <summary>Is your POS system VAT-compliant?</summary>
-          <p>Yes, every POS deployment meets current UAE VAT and e-invoicing requirements.</p>
+          <summary>Is your POS system tax-compliant?</summary>
+          <p>Our POS work is built around VAT invoicing and reporting, including UAE VAT. Requirements differ by country and change over time, so we confirm them with your accountant for each deployment.</p>
         </details>
         <details class="faq-item">
           <summary>Do you offer support after launch?</summary>
           <p>Yes — monthly IT support, maintenance, and monitoring plans are available for every service line.</p>
         </details>
         <details class="faq-item">
-          <summary>Do you work outside the UAE?</summary>
-          <p>Yes. Ventixora serves businesses in the UAE, USA, United Kingdom and Canada, with local tax, payments and search behaviour in the brief.</p>
+          <summary>Which countries do you work in?</summary>
+          <p>Ventixora serves businesses in the UAE, USA, United Kingdom and Canada, with local tax, payments and search behaviour in the brief.</p>
         </details>
         <details class="faq-item">
           <summary>Are there long-term contracts?</summary>
@@ -529,9 +577,9 @@
     '@context' => 'https://schema.org',
     '@type' => 'FAQPage',
     'mainEntity' => [
-      ['@type' => 'Question', 'name' => 'How long before I see results?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Website and ad-driven leads typically start within 2–4 weeks. SEO compounds over 3–6 months and becomes your lowest-cost channel long term.']],
+      ['@type' => 'Question', 'name' => 'How long before I see results?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Timing depends on your market, budget and starting point. Paid campaigns can produce enquiries within weeks, while SEO usually takes several months to compound. We give a written estimate after the free audit and never promise a guaranteed result.']],
       ['@type' => 'Question', 'name' => 'Do I need all services, or can I start with one?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Start with whatever your business needs most — a website, a POS system, or a marketing engine. Most clients add services as growth demands it.']],
-      ['@type' => 'Question', 'name' => 'Do you work outside the UAE?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Ventixora serves businesses in the UAE, USA, United Kingdom and Canada, with local tax, payments and search behaviour in the brief.']],
+      ['@type' => 'Question', 'name' => 'Which countries do you work in?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Ventixora serves businesses in the UAE, USA, United Kingdom and Canada, with local tax, payments and search behaviour in the brief.']],
       ['@type' => 'Question', 'name' => 'Are there long-term contracts?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No lock-in contracts. We work month to month and earn renewal through results.']],
     ],
   ];

@@ -12,21 +12,21 @@
     <div class="cine-veil"></div>
     <div class="cine-scan"></div>
     <div class="wrap cine-inner">
-      <div class="eyebrow">Service systems · UAE</div>
-      <h1>Nine divisions. <span class="grad-text">One skyline</span> of work.</h1>
-      <p class="sp-lede">Pick the leak. Hover a system. Open the brief. Web, store, till, ads, apps, AI, QA and hosting — shot for operators in Dubai, Abu Dhabi and Sharjah who buy with their eyes first.</p>
+      <div class="eyebrow">Service systems · UAE · USA · UK · Canada</div>
+      <h1>Fifteen divisions. <span class="grad-text">One accountable</span> team.</h1>
+      <p class="sp-lede">Pick the leak. Hover a system. Open the brief. Web, store, till, ads, apps, AI, QA and hosting — built for operators in the UAE, USA, UK and Canada who want one team accountable for the result.</p>
       <div class="cine-stats">
-        <div class="glass"><b>9</b><span>live service systems</span></div>
-        <div class="glass"><b>UAE</b><span>built for this market</span></div>
-        <div class="glass"><b>VAT</b><span>aware by default</span></div>
+        <div class="glass"><b>15</b><span>service divisions</span></div>
+        <div class="glass"><b>4</b><span>markets served</span></div>
+        <div class="glass"><b>Tax</b><span>aware per country</span></div>
       </div>
     </div>
   </section>
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Web Design</span><span>Shopify</span><span>VAT POS</span><span>Local SEO</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
-      <span>Web Design</span><span>Shopify</span><span>VAT POS</span><span>Local SEO</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
+      <span>Web Design</span><span>Shopify</span><span>POS Systems</span><span>Local SEO</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
+      <span>Web Design</span><span>Shopify</span><span>POS Systems</span><span>Local SEO</span><span>Flutter</span><span>AI Chatbots</span><span>QA Gates</span><span>Microsoft 365</span><span>Brand Systems</span>
     </div>
   </div>
 
@@ -37,7 +37,7 @@
           <div class="eyebrow">Live stage</div>
           <h2>Hover a division. Watch the room change.</h2>
         </div>
-        <p>An interactive preview of the nine systems — then the full brief, with the same colors as home and a layout that is not a text wall.</p>
+        <p>An interactive preview of the core systems — then the full brief, with the same colors as home and a layout that is not a text wall.</p>
       </div>
       <div class="stage reveal" id="serviceStage">
         <div class="stage-list">
@@ -70,7 +70,7 @@
   <section class="section" style="padding-top:0;">
     <div class="wrap">
       <div class="eyebrow reveal">Enter a system</div>
-      <h2 class="reveal" style="margin-bottom:22px;">Image-led briefs. Not nine identical cards.</h2>
+      <h2 class="reveal" style="margin-bottom:22px;">Image-led briefs for the core divisions.</h2>
       <div class="shot-grid">
         @foreach ($services as $i => $item)
           <a class="shot-card magnet reveal {{ $i === 0 ? 'span-2' : '' }}" href="{{ route('services.show', $item['slug']) }}">
@@ -87,17 +87,37 @@
     </div>
   </section>
 
+  <section class="section tight">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Engineering &amp; design divisions</div>
+        <h2>Software, design, security, cloud, product and data</h2>
+        <p>The deeper engineering side: for teams that need custom software, secure infrastructure or an MVP, not just a website.</p>
+      </div>
+      <div class="div-grid reveal">
+        @foreach (config('catalog.more_services') as $item)
+          <a class="div-card" href="{{ route('services.show', $item['slug']) }}">
+            <small>{{ $item['tag'] }}</small>
+            <h3>{{ $item['title'] }}</h3>
+            <p>{{ $item['short'] }}</p>
+          </a>
+        @endforeach
+      </div>
+      <p class="reveal" style="margin-top:22px;">Prefer to add people to your own team? See <a href="{{ route('hire.index') }}">hiring options</a> or <a href="{{ route('pricing') }}">engagement models</a>.</p>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <div class="split-shot reveal">
         <div class="split-img">
-          <img src="{{ asset('images/services/svc-pos.png') }}" alt="UAE retail counter">
+          <img src="{{ asset('images/services/svc-pos.png') }}" alt="Retail counter with POS">
         </div>
         <div class="split-copy sp-copy">
-          <div class="eyebrow">UAE-first</div>
-          <h2>Built for how this country actually buys.</h2>
+          <div class="eyebrow">Local-first</div>
+          <h2>Built for how each market actually buys.</h2>
           <p>Mobile thumbs. VAT on the invoice. WhatsApp as a sales desk. Neighbourhood search. Friday traffic that does not wait for a European sprint. Every brief below is written for the person who gets blamed if it fails.</p>
-          <p>Pick the leak. We will not pitch nine retainers until the sequence is mapped.</p>
+          <p>Pick the leak. We will not pitch several retainers until the sequence is mapped.</p>
           <a class="btn btn-ghost" href="{{ url('/#audit') }}">Get the free growth audit</a>
         </div>
       </div>

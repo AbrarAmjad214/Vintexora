@@ -15,7 +15,7 @@
           <a href="{{ route('services.index') }}">Services</a><span class="sep">/</span>
           <span class="current">AI Automation</span>
         </div>
-        <div class="eyebrow">AI &amp; Business Automation · UAE</div>
+        <div class="eyebrow">AI &amp; Business Automation · UAE · USA · UK · Canada</div>
         <h1>Automate the work your team already hates — with <span class="grad-text">guardrails.</span></h1>
         <p class="hero-sub">AI chatbots, workflows, CRM and integrations that are useful on Monday, auditable, and not a bot that invents your prices.</p>
         <div class="hero-ctas">
@@ -40,7 +40,7 @@
             <div class="flow-node"><small>SYSTEM</small><b>Close</b></div>
           </div>
           <div class="flow-log">
-            <em>log</em> grounded FAQ · no invented VAT<br>
+            <em>log</em> grounded FAQ · no invented tax figures<br>
             <em>log</em> escalate WhatsApp · last 3 messages<br>
             <em>warn</em> Friday quiet hours · do not ping
           </div>
@@ -51,8 +51,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>AI chatbots</span><span>Workflows</span><span>CRM automation</span><span>WhatsApp handoff</span><span>Grounded answers</span><span>No invented VAT</span><span>Friday quiet hours</span><span>PDPL-minded</span>
-      <span>AI chatbots</span><span>Workflows</span><span>CRM automation</span><span>WhatsApp handoff</span><span>Grounded answers</span><span>No invented VAT</span><span>Friday quiet hours</span><span>PDPL-minded</span>
+      <span>AI chatbots</span><span>Workflows</span><span>CRM automation</span><span>WhatsApp handoff</span><span>Grounded answers</span><span>No invented tax figures</span><span>Local quiet hours</span><span>Privacy-minded (GDPR / PIPEDA / US state laws)</span>
+      <span>AI chatbots</span><span>Workflows</span><span>CRM automation</span><span>WhatsApp handoff</span><span>Grounded answers</span><span>No invented tax figures</span><span>Local quiet hours</span><span>Privacy-minded (GDPR / PIPEDA / US state laws)</span>
     </div>
   </div>
 
@@ -61,11 +61,11 @@
       <div class="section-head reveal">
         <div class="eyebrow">We do not sell “AI” as a personality</div>
         <h2>We sell hours back and fewer dropped leads</h2>
-        <p>UAE businesses lose time on the same loops: Instagram DMs, Excel into the CRM, invoice chasing, “what are your hours in Ramadan?” at 1am. Engagements start with a process audit, not a model demo.</p>
+        <p>Businesses in the UAE, USA, UK and Canada lose time on the same loops: Instagram DMs, Excel into the CRM, invoice chasing, “what are your holiday hours?” at 1am. Engagements start with a process audit, not a model demo.</p>
       </div>
       <div class="lanes reveal" id="loops">
         <div class="lane"><b>CAPTURE</b><span>Lead in from web, ads, WhatsApp, Instagram — into one CRM with fields sales will fill.</span></div>
-        <div class="lane"><b>DECIDE</b><span>Qualify and route by emirate, language, or offer. Not “Dubai” as a personality.</span></div>
+        <div class="lane"><b>DECIDE</b><span>Qualify and route by region, language, or offer. Not “Dubai” or “London” as a personality.</span></div>
         <div class="lane"><b>ACT</b><span>Human or bot follow-up with context. A bot that cannot hand to WhatsApp is a dead end.</span></div>
         <div class="lane"><b>CLOSE</b><span>Deal, ticket, or order in the system of record — the same customer POS will see.</span></div>
       </div>
@@ -77,14 +77,14 @@
       <div class="section-head reveal">
         <div class="eyebrow">The stack · scroll the stages</div>
         <h2>Chatbots, workflows, CRM — named, not buzzworded</h2>
-        <p>Each layer is a different job. Scroll: the next stage pins, the way a real UAE loop actually runs at 1am.</p>
+        <p>Each layer is a different job. Scroll: the next stage pins, the way a real business loop actually runs at 1am.</p>
       </div>
       <div class="story-stage">
         <article class="story-panel">
           <div>
             <div class="story-kicker">STAGE 01 · CHATBOT</div>
             <h3>Grounded answers. WhatsApp with the last three messages.</h3>
-            <p>FAQs, catalogues, policies. No invented VAT. Escalation to a desk with history. Measured on booked jobs, not “conversations”.</p>
+            <p>FAQs, catalogues, policies. No invented tax figures. Escalation to a desk with history. Measured on booked jobs, not “conversations”.</p>
           </div>
           <div class="story-visual">
             <div class="chat-sim">
@@ -98,7 +98,7 @@
           <div>
             <div class="story-kicker">STAGE 02 · WORKFLOW</div>
             <h3>When this form submits, do these six things</h3>
-            <p>Approvals, packs, onboarding, offboarding that revokes Microsoft 365. We map the exception path. A happy-path Zap is not a UAE process.</p>
+            <p>Approvals, packs, onboarding, offboarding that revokes Microsoft 365. We map the exception path. A happy-path Zap is not a real process.</p>
           </div>
           <div class="story-visual">
             <div class="csv-lines">
@@ -137,7 +137,7 @@
             <div class="csv-lines">
               allow: your price list<br>
               allow: opening hours<br>
-              <em>deny: invent AED / VAT</em><br>
+              <em>deny: invent prices / tax</em><br>
               log: prompt + output<br>
               swap: model vendor ≠ rewrite company
             </div>
@@ -192,7 +192,7 @@
       <div class="why-list reveal">
         <div class="why-row"><span class="num mono">01</span><div><h3>Grounded bots</h3><p>Answers from your content. Escalation with history. No hallucinated prices.</p></div></div>
         <div class="why-row"><span class="num mono">02</span><div><h3>Exception maps</h3><p>We automate the messy middle, not only the slide-deck happy path.</p></div></div>
-        <div class="why-row"><span class="num mono">03</span><div><h3>UAE constraints</h3><p>Bilingual names, Friday quiet hours, WhatsApp handoff with the last three messages.</p></div></div>
+        <div class="why-row"><span class="num mono">03</span><div><h3>Local constraints</h3><p>Bilingual names, local quiet hours, WhatsApp or SMS handoff with the last three messages.</p></div></div>
         <div class="why-row"><span class="num mono">04</span><div><h3>Fails visibly</h3><p>A queue and an alert — not a silent skip. Named owner in operations, not in the vendor.</p></div></div>
       </div>
     </div>
@@ -200,14 +200,14 @@
 
   <section class="section tight">
     <div class="wrap">
-      <div class="section-head reveal"><h2>A gadget bot vs. a system the Emirates will adopt</h2></div>
+      <div class="section-head reveal"><h2>A gadget bot vs. a system your team will adopt</h2></div>
       <div class="compare-wrap reveal">
         <table>
           <thead>
             <tr><th></th><th class="hl">Ventixora automation</th><th>Chatbot plugin</th></tr>
           </thead>
           <tbody>
-            <tr><td>Knowledge</td><td class="hl">Your FAQs, catalogue, policies</td><td>Invented AED figures</td></tr>
+            <tr><td>Knowledge</td><td class="hl">Your FAQs, catalogue, policies</td><td>Invented price figures</td></tr>
             <tr><td>Handoff</td><td class="hl">WhatsApp with context</td><td>Dead end at midnight</td></tr>
             <tr><td>CRM</td><td class="hl">Cleaned, then assigned</td><td>Faster duplicates</td></tr>
             <tr><td>Data</td><td class="hl">PDPL-minded, logged, swappable model</td><td>Whatever the SaaS defaulted to</td></tr>
@@ -227,15 +227,15 @@
       <div class="reveal">
         <details class="faq-item" open>
           <summary>Is every loop a chatbot candidate?</summary>
-          <p>No. “Answer the same five questions at midnight” is. “Copy this spreadsheet into the CRM” is workflow. “Nobody owns Abu Dhabi leads” is CRM automation. Name which one you are.</p>
+          <p>No. “Answer the same five questions at midnight” is. “Copy this spreadsheet into the CRM” is workflow. “Nobody owns the Toronto leads” is CRM automation. Name which one you are.</p>
         </details>
         <details class="faq-item">
           <summary>Will you connect ChatGPT to everything?</summary>
           <p>No. We care what the model is allowed to say, what leaves the tenant, and whether you can swap vendors without rewriting the company.</p>
         </details>
         <details class="faq-item">
-          <summary>Do you need Arabic on day one?</summary>
-          <p>Routing in Arabic and English when you have the content to support it. A bot that cannot store Arabic names correctly will duplicate forever.</p>
+          <summary>Do you need Arabic or French on day one?</summary>
+          <p>Routing in English, Arabic or French when you have the content to support it. A bot that cannot store non-English names correctly will duplicate forever.</p>
         </details>
         <details class="faq-item">
           <summary>How fast until we see hours back?</summary>

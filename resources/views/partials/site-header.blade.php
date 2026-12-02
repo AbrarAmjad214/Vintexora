@@ -1,12 +1,12 @@
 <header>
   <nav class="nav">
     <a href="{{ url('/') }}" class="brand">
-      <img src="{{ asset(config('seo.mark')) }}" alt="Ventixora logo" width="34" height="34">
+      <img src="{{ asset(config('seo.mark')) }}" alt="Ventixora logo" width="58" height="34">
       <span class="brand-name">VENTIXORA</span>
     </a>
     <div class="nav-links" id="siteNav">
       <div class="has-drop">
-        <button type="button" class="drop-trigger {{ request()->is('services*') ? 'is-on' : '' }}" aria-expanded="false" aria-haspopup="true" aria-controls="servicesDrop">
+        <button type="button" class="drop-trigger {{ request()->is('services*') ? 'is-on' : '' }}" aria-expanded="false" aria-haspopup="true" aria-controls="servicesDrop" data-href="{{ route('services.index') }}">
           Services
         </button>
         <div class="mobile-services">

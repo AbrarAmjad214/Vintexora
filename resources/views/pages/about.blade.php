@@ -14,9 +14,9 @@
           <a href="{{ url('/') }}">Ventixora</a><span class="sep">/</span>
           <span class="current">About</span>
         </div>
-        <div class="eyebrow">About · UAE</div>
+        <div class="eyebrow">About · UAE · USA · UK · Canada</div>
         <h1>One team for the website, the store, the till, and the demand that fills them.</h1>
-        <p class="hero-sub">Ventixora exists because UAE operators were tired of a web freelancer, a POS vendor, and an ads agency who would not read each other’s reports. We sit in the middle on purpose.</p>
+        <p class="hero-sub">Ventixora exists because business owners were tired of a web freelancer, a POS vendor, and an ads agency who would not read each other’s reports. We sit in the middle on purpose.</p>
         <div class="hero-ctas">
           <a href="#audit" class="btn btn-primary">Get a Free Growth Audit</a>
           <a href="{{ route('services.index') }}" class="btn btn-ghost">See all services</a>
@@ -28,8 +28,8 @@
   <section class="section" style="padding-top:0;">
     <div class="wrap">
       <div class="about-stats reveal">
-        <div class="about-stat"><b>9</b><span>Service divisions under one roof</span></div>
-        <div class="about-stat"><b>UAE</b><span>Built for this market — VAT, mobile, WhatsApp</span></div>
+        <div class="about-stat"><b>15</b><span>Service divisions under one roof</span></div>
+        <div class="about-stat"><b>4</b><span>Markets: UAE, USA, UK and Canada, each with local defaults</span></div>
         <div class="about-stat"><b>0</b><span>Lock-in contracts. We earn the next month.</span></div>
       </div>
     </div>
@@ -39,9 +39,9 @@
     <div class="wrap mag-split">
       <div class="prose reveal">
         <div class="eyebrow">Why we exist</div>
-        <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:16px;">Growth work that survives a Friday night in Dubai.</h2>
-        <p>A campaign is useless if checkout fails on a mid-range Android. A beautiful site is useless if the till sells a size the warehouse does not have. A chatbot is useless if it invents a VAT rate. We build and run the stack as one system so those sentences stop being true.</p>
-        <p>We work with retail, F&amp;B, clinics, and corporate teams across Dubai, Abu Dhabi, Sharjah and the Northern Emirates. Start with one leak. Add the next division when growth demands it — not because a pitch deck has nine logos.</p>
+        <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:16px;">Growth work that survives a Friday-night traffic spike.</h2>
+        <p>A campaign is useless if checkout fails on a mid-range Android. A beautiful site is useless if the till sells a size the warehouse does not have. A chatbot is useless if it invents a tax rate. We build and run the stack as one system so those sentences stop being true.</p>
+        <p>We work with retail, F&amp;B, clinics, startups and corporate teams across the UAE, USA, UK and Canada. Start with one leak. Add the next division when growth demands it — not because a pitch deck has fifteen logos.</p>
       </div>
       <div class="stack-cards reveal">
         <article><h3>Operators, not demos</h3><p>We design for cashiers, sales leads, and the person who gets the 11pm WhatsApp — not for a quiet Tuesday slide.</p></article>
@@ -70,12 +70,12 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Divisions</div>
-        <h2>Nine systems. Open the brief that matches this quarter.</h2>
+        <h2>Fifteen divisions. Open the brief that matches this quarter.</h2>
       </div>
       <div class="div-grid reveal">
-        @foreach ($services as $item)
+        @foreach (array_merge($services, config('catalog.more_services')) as $item)
           <a class="div-card" href="{{ route('services.show', $item['slug']) }}">
-            <small>{{ $item['code'] }}</small>
+            <small>{{ $item['code'] ?? $item['tag'] }}</small>
             <h3>{{ $item['title'] }}</h3>
             <p>{{ $item['short'] }}</p>
           </a>

@@ -17,9 +17,9 @@
           <a href="{{ route('services.index') }}">Services</a><span class="sep">/</span>
           <span class="current">Web Design &amp; Development</span>
         </div>
-        <div class="eyebrow">Web Design &amp; Development · UAE</div>
+        <div class="eyebrow">Web Design &amp; Development · UAE · USA · UK · Canada</div>
         <h1>A website that looks premium, loads fast, and actually turns visitors into <span class="grad-text">customers.</span></h1>
-        <p class="hero-sub">We design and build custom business websites, corporate sites, and landing pages for companies across Dubai, Abu Dhabi, and Sharjah — built mobile-first, because that's how the UAE actually browses.</p>
+        <p class="hero-sub">We design and build custom business websites, corporate sites, and landing pages for companies across the UAE, USA, UK and Canada — built mobile-first, because that's how customers actually browse.</p>
         <div class="hero-ctas">
           <a href="#audit" class="btn btn-primary">Get a Free Website Audit</a>
           <a href="#process" class="btn btn-ghost">See Our Process</a>
@@ -27,7 +27,7 @@
         <div class="proof-strip">
           <span class="proof-chip">Mobile-first design</span>
           <span class="proof-chip">WordPress &amp; custom builds</span>
-          <span class="proof-chip">Built for UAE search behavior</span>
+          <span class="proof-chip">Built for local search behavior</span>
         </div>
       </div>
 
@@ -55,8 +55,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Mobile-first</span><span>WordPress</span><span>Custom builds</span><span>0.8s load</span><span>WhatsApp above the fold</span><span>AR / EN ready</span><span>UAE search behaviour</span>
-      <span>Mobile-first</span><span>WordPress</span><span>Custom builds</span><span>0.8s load</span><span>WhatsApp above the fold</span><span>AR / EN ready</span><span>UAE search behaviour</span>
+      <span>Mobile-first</span><span>WordPress</span><span>Custom builds</span><span>0.8s load</span><span>WhatsApp / phone above the fold</span><span>Multilingual ready</span><span>Local search behaviour</span>
+      <span>Mobile-first</span><span>WordPress</span><span>Custom builds</span><span>0.8s load</span><span>WhatsApp / phone above the fold</span><span>Multilingual ready</span><span>Local search behaviour</span>
     </div>
   </div>
 
@@ -66,7 +66,7 @@
       <div class="problem-copy reveal">
         <div class="eyebrow">Why this matters</div>
         <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:20px;">Why your website could be costing you customers</h2>
-        <p>Most UAE businesses don't lose customers because they lack demand — they lose them because their website is slow, outdated, or impossible to navigate on a phone. A visitor in Dubai searching for your service on their commute won't wait five seconds for a page to load, and they won't dig through three menus to find your contact number. They'll click back and call your competitor instead.</p>
+        <p>Most businesses in the UAE, USA, UK and Canada don't lose customers because they lack demand — they lose them because their website is slow, outdated, or impossible to navigate on a phone. A visitor in Dubai, London, Toronto or Texas searching for your service on their commute won't wait five seconds for a page to load, and they won't dig through three menus to find your contact number. They'll click back and call your competitor instead.</p>
         <p>A website built without strategy is just a digital brochure nobody reads. A website built around how your customers actually search, browse, and decide is a sales tool that works 24 hours a day.</p>
       </div>
       <div class="decay-diagram reveal">
@@ -176,21 +176,21 @@
   <section class="section" style="padding-top:0;">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">Why UAE businesses choose Ventixora</div>
-        <h2>Built for how the UAE actually browses and buys</h2>
+        <div class="eyebrow">Why businesses across four markets choose Ventixora</div>
+        <h2>Built for how customers actually browse and buy</h2>
       </div>
       <div class="why-list reveal">
         <div class="why-row">
           <span class="num mono">01</span>
-          <div><h3>Mobile-first by default</h3><p>The majority of UAE web traffic is mobile; we design for that reality, not desktop first.</p></div>
+          <div><h3>Mobile-first by default</h3><p>The majority of web traffic in our markets is mobile; we design for that reality, not desktop first.</p></div>
         </div>
         <div class="why-row">
           <span class="num mono">02</span>
-          <div><h3>Bilingual-ready</h3><p>Structured to support Arabic-English content when your business needs it.</p></div>
+          <div><h3>Bilingual-ready</h3><p>Structured to support multilingual content (English, plus Arabic or French where needed).</p></div>
         </div>
         <div class="why-row">
           <span class="num mono">03</span>
-          <div><h3>Local behavior built in</h3><p>WhatsApp click-to-chat, UAE phone formatting, and local payment gateway compatibility.</p></div>
+          <div><h3>Local behavior built in</h3><p>Click-to-chat and click-to-call, local phone formatting, and payment gateway compatibility for each country.</p></div>
         </div>
         <div class="why-row">
           <span class="num mono">04</span>
@@ -244,14 +244,14 @@
     <div class="wrap section checklist-inner">
       <div class="checklist-copy reveal">
         <div class="eyebrow">Beyond design</div>
-        <h2 style="font-size:clamp(24px,3vw,32px);">What UAE customers expect from a business website</h2>
-        <p style="color:var(--muted);font-size:14.5px;margin-top:14px;">A website that "looks nice" isn't the same as a website that performs. UAE customers — whether they're comparing clinics in Abu Dhabi or corporate service providers in Business Bay — move fast and expect a specific set of things before they trust a business enough to call or buy. We design every website against this checklist before it ever reaches a client for review.</p>
+        <h2 style="font-size:clamp(24px,3vw,32px);">What customers expect from a business website</h2>
+        <p style="color:var(--muted);font-size:14.5px;margin-top:14px;">A website that "looks nice" isn't the same as a website that performs. Customers — whether they're comparing clinics in Abu Dhabi, law firms in London or contractors in Toronto — move fast and expect a specific set of things before they trust a business enough to call or buy. We design every website against this checklist before it ever reaches a client for review.</p>
         <ul>
           <li><b>Phone &amp; WhatsApp above the fold</b> — not buried three clicks deep.</li>
           <li><b>Trust signals near the top</b> — certifications, years in business, client logos, or reviews.</li>
           <li><b>Fast load on mobile data</b> — not every visitor is on fast wifi.</li>
           <li><b>Clear service structure</b> — a confusing menu means a lost lead.</li>
-          <li><b>Arabic-English readiness</b> — bilingual expansion without a rebuild.</li>
+          <li><b>Multilingual readiness</b> — adding Arabic or French where needed, without a rebuild.</li>
         </ul>
       </div>
 
@@ -301,7 +301,7 @@
         </details>
         <details class="faq-item">
           <summary>Will my website work well on mobile?</summary>
-          <p>Yes. Every site is designed mobile-first and tested across devices before launch, since most UAE traffic comes from mobile.</p>
+          <p>Yes. Every site is designed mobile-first and tested across devices before launch, since most traffic in our markets comes from mobile.</p>
         </details>
         <details class="faq-item">
           <summary>Can you redesign my existing site without losing my Google rankings?</summary>

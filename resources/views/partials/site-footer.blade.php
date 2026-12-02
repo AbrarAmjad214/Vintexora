@@ -3,7 +3,7 @@
     <div class="footer-top">
       <div>
         <div class="footer-brand">
-          <img src="{{ asset(config('seo.mark')) }}" alt="Ventixora logo" width="34" height="34">
+          <img src="{{ asset(config('seo.mark')) }}" alt="Ventixora logo" width="58" height="34">
           <span>VENTIXORA</span>
         </div>
         <p class="footer-tagline">Full-stack digital growth for businesses in the UAE, USA, UK and Canada — web, e-commerce, POS, marketing and automation.</p>

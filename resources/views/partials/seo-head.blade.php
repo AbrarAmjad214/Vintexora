@@ -34,4 +34,6 @@
 <meta name="author" content="Ventixora">
 <meta name="geo.placename" content="Dubai, United Arab Emirates">
 <meta name="geo.region" content="AE">
-<link rel="icon" href="{{ asset(config('seo.og_image')) }}" type="image/png">
+<link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+<link rel="icon" href="{{ asset('images/favicon-256.png') }}" type="image/png" sizes="256x256">
+<link rel="apple-touch-icon" href="{{ asset('images/favicon-256.png') }}">

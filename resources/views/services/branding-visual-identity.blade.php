@@ -15,7 +15,7 @@
           <a href="{{ route('services.index') }}">Services</a><span class="sep">/</span>
           <span class="current">Branding</span>
         </div>
-        <div class="eyebrow">Branding &amp; Visual Identity · UAE</div>
+        <div class="eyebrow">Branding &amp; Visual Identity · UAE · USA · UK · Canada</div>
         <h1>Look like the company you are trying to become — in the <span class="grad-text">rooms that decide.</span></h1>
         <p class="hero-sub">Brand strategy, logo, identity, guidelines, company profiles and decks for firms judged in three seconds on Instagram and thirty seconds in a lobby.</p>
         <div class="hero-ctas">
@@ -56,11 +56,11 @@
       <div class="prose reveal">
         <div class="eyebrow">Identity as infrastructure</div>
         <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:18px;">A logo is a mark. A brand is a system your website, POS, ads and decks can all obey.</h2>
-        <p>UAE markets are visually loud. Malls, LinkedIn, and tender portals compete for the same attention. Brand strategy is how we decide what you will never look like — after listening to how customers describe you (it is rarely how you describe yourself).</p>
+        <p>Our markets are visually loud. Malls, LinkedIn, and tender portals compete for the same attention. Brand strategy is how we decide what you will never look like — after listening to how customers describe you (it is rarely how you describe yourself).</p>
         <p>Logo design earns its keep at favicon size, on a delivery sticker, and on a 6-metre banner in Media City. Corporate identity extends the mark into colour, type, photography and motion. Brand guidelines are the enforcement layer so the next intern cannot invent a seventh purple.</p>
       </div>
       <div class="stack-cards reveal">
-        <article><h3>Company profile</h3><p>Procurement-skimmable: capabilities, licenses, footprint, proof. Print and PDF share one grid. Arabic versions are designed, not squeezed.</p></article>
+        <article><h3>Company profile</h3><p>Procurement-skimmable: capabilities, licenses, footprint, proof. Print and PDF share one grid. Arabic or French versions where needed are designed, not squeezed.</p></article>
         <article><h3>Presentation design</h3><p>Masters your team can edit. One idea per slide. A cover that looks like your website — because it should. No 2008 clipart.</p></article>
         <article><h3>Graphic design</h3><p>Social templates, event walls, campaign lockups. Instagram should not look like a different company from the tender PDF.</p></article>
       </div>
@@ -89,12 +89,12 @@
         <div>
           <small>ENGLISH</small>
           <strong>VENTIXORA</strong>
-          <p style="color:var(--muted);margin-top:12px;font-size:14px;">Clear space, weight, and a wordmark that holds next to Arabic without shrinking into a caption.</p>
+          <p style="color:var(--muted);margin-top:12px;font-size:14px;">Clear space, weight, and a wordmark that holds next to Arabic or other scripts without shrinking into a caption.</p>
         </div>
         <div>
           <small>العربية</small>
           <strong>عربي / EN</strong>
-          <p style="color:var(--muted);margin-top:12px;font-size:14px;">Bilingual lockups designed as a pair — not an export afterthought when the first tender in Abu Dhabi asks.</p>
+          <p style="color:var(--muted);margin-top:12px;font-size:14px;">Bilingual lockups designed as a pair — not an export afterthought when the first tender or RFP in a new market asks.</p>
         </div>
       </div>
     </div>
@@ -107,8 +107,8 @@
         <h2>From workshop to a live surface — not a moodboard that never leaves Figma</h2>
       </div>
       <div class="process-track reveal">
-        <div class="process-step"><div class="process-num">01</div><h3>Workshop</h3><p>Territory, audience, and the competitor you will never copy. Verbal tone a sales lead in Abu Dhabi can actually say.</p></div>
-        <div class="process-step"><div class="process-num">02</div><h3>Mark</h3><p>A tight range, not 40 directions. Industry clichés avoided. Trademark sense-check. Arabic wordmark pairing.</p></div>
+        <div class="process-step"><div class="process-num">01</div><h3>Workshop</h3><p>Territory, audience, and the competitor you will never copy. Verbal tone a sales lead in Dubai, London or Toronto can actually say.</p></div>
+        <div class="process-step"><div class="process-num">02</div><h3>Mark</h3><p>A tight range, not 40 directions. Industry clichés avoided. Trademark sense-check. Arabic wordmark pairing where needed.</p></div>
         <div class="process-step"><div class="process-num">03</div><h3>Identity</h3><p>Colour (including contrast), type licensing, photography direction: real operations, not a licence pack of laptops.</p></div>
         <div class="process-step"><div class="process-num">04</div><h3>Guidelines</h3><p>Working PDF + simple Figma library. Do-nots. Living file when you add a sub-brand or a new emirate office.</p></div>
         <div class="process-step"><div class="process-num">05</div><h3>First production</h3><p>Usually the company profile or the website header — so the system is proven before campaigns drift.</p></div>
@@ -124,8 +124,8 @@
       </div>
       <div class="why-list reveal">
         <div class="why-row"><span class="num mono">01</span><div><h3>Surface testing</h3><p>Marks must survive web, ads, POS paper and a dark UI — or they come back to the bench.</p></div></div>
-        <div class="why-row"><span class="num mono">02</span><div><h3>Bilingual lockups</h3><p>Arabic and English are designed as a pair, not an export afterthought.</p></div></div>
-        <div class="why-row"><span class="num mono">03</span><div><h3>Sales-room honesty</h3><p>Profiles and decks built for how UAE buyers actually skim, not for design awards.</p></div></div>
+        <div class="why-row"><span class="num mono">02</span><div><h3>Bilingual lockups</h3><p>English and Arabic (or French) are designed as a pair where needed, not an export afterthought.</p></div></div>
+        <div class="why-row"><span class="num mono">03</span><div><h3>Sales-room honesty</h3><p>Profiles and decks built for how buyers actually skim, not for design awards.</p></div></div>
         <div class="why-row"><span class="num mono">04</span><div><h3>Group marks</h3><p>If the parent has locked the logo, we build the local system around it instead of picking a fight you cannot win.</p></div></div>
       </div>
     </div>
@@ -166,8 +166,8 @@
           <p>We design the local identity around it: colour, type, bilingual rules, profile and decks. We do not pick a fight you cannot win.</p>
         </details>
         <details class="faq-item">
-          <summary>Do you design Arabic versions?</summary>
-          <p>Arabic lockups are designed as a pair with English — not squeezed into a leftover box when procurement asks.</p>
+          <summary>Do you design Arabic or French versions?</summary>
+          <p>Arabic or French lockups are designed as a pair with English — not squeezed into a leftover box when procurement asks.</p>
         </details>
         <details class="faq-item">
           <summary>Will this work on our website and POS?</summary>

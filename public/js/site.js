@@ -34,7 +34,7 @@
     dropWrap.classList.toggle('is-open', open);
     drop.classList.toggle('is-open', open);
     dropTrigger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.body.classList.toggle('drop-open', open);
+    document.body.classList.toggle('drop-open', open && mobile());
     if (open) placeDrop();
     else drop.removeAttribute('style');
   };
@@ -53,9 +53,18 @@
   }
 
   if (dropTrigger && dropWrap && drop) {
+    const canHover = () => window.matchMedia('(hover:hover) and (min-width:981px)').matches;
+    let hoverTimer;
+    const hoverOpen = () => { if (!canHover()) return; clearTimeout(hoverTimer); setDropOpen(true); };
+    const hoverClose = () => { if (!canHover()) return; clearTimeout(hoverTimer); hoverTimer = setTimeout(() => setDropOpen(false), 160); };
+    [dropWrap, drop].forEach((el) => { el.addEventListener('mouseenter', hoverOpen); el.addEventListener('mouseleave', hoverClose); });
+    dropTrigger.addEventListener('focus', () => { if (canHover() && dropTrigger.matches(':focus-visible')) setDropOpen(true); });
+
     dropTrigger.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
+      // With a mouse the menu opens on hover, so a click goes to the full services page.
+      if (canHover() && dropTrigger.dataset.href) { window.location.href = dropTrigger.dataset.href; return; }
       setDropOpen(!drop.classList.contains('is-open'));
     });
 
@@ -70,6 +79,13 @@
     window.addEventListener('scroll', () => {
       if (drop.classList.contains('is-open') && !mobile()) placeDrop();
     }, { passive: true });
+  }
+
+  const header = document.querySelector('header');
+  if (header) {
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
   }
 
   document.addEventListener('keydown', (e) => {

@@ -15,9 +15,9 @@
           <a href="{{ route('services.index') }}">Services</a><span class="sep">/</span>
           <span class="current">Hosting &amp; IT</span>
         </div>
-        <div class="eyebrow">Hosting, Maintenance &amp; IT · UAE</div>
+        <div class="eyebrow">Hosting, Maintenance &amp; IT · UAE · USA · UK · Canada</div>
         <h1>Keep the site up, the mail flowing, and the backup <span class="grad-text">actually restorable.</span></h1>
-        <p class="hero-sub">Hosting, cloud, Microsoft 365, maintenance and monthly IT support for UAE teams who cannot discover downtime on a customer WhatsApp.</p>
+        <p class="hero-sub">Hosting, cloud, Microsoft 365, maintenance and monthly IT support for teams in the UAE, USA, UK and Canada who cannot discover downtime on a customer WhatsApp or email.</p>
         <div class="hero-ctas">
           <a href="#audit" class="btn btn-primary">Take Over Hosting</a>
           <a href="#takeover" class="btn btn-ghost">First 30 days</a>
@@ -52,7 +52,7 @@
     <div class="wrap prose reveal" style="max-width:720px;">
       <div class="eyebrow">The quiet revenue killer</div>
       <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:16px;">A beautiful site that is down, hacked, or sending mail to spam is not a marketing problem. It is operations.</h2>
-      <p>Dubai campaigns do not wait for a “we will look on Sunday” ticket. Friday brunch traffic, 11pm COD confirmations, and Monday RFPs all hit the same origin. We host and manage clouds for WordPress, Laravel, and commerce stacks we also build — so the people who wrote the code keep it alive.</p>
+      <p>Campaigns in Dubai, London, Toronto or Texas do not wait for a “we will look on Sunday” ticket. Friday brunch traffic, 11pm COD confirmations, and Monday RFPs all hit the same origin. We host and manage clouds for WordPress, Laravel, and commerce stacks we also build — so the people who wrote the code keep it alive.</p>
     </div>
   </section>
 
@@ -92,12 +92,12 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Why Ventixora</div>
-        <h2>Boring is how UAE operators sleep</h2>
+        <h2>Boring is how operators sleep</h2>
       </div>
       <div class="why-list reveal">
         <div class="why-row"><span class="num mono">01</span><div><h3>Restore, not ritual</h3><p>Backups are proven with drills. A file you have never opened is not a strategy.</p></div></div>
         <div class="why-row"><span class="num mono">02</span><div><h3>Same-team ops</h3><p>When a plugin fights a custom block, the people who made both are in the same stand-up.</p></div></div>
-        <div class="why-row"><span class="num mono">03</span><div><h3>Campaign calendar</h3><p>No reckless updates on the eve of a Dubai sale or a board demo.</p></div></div>
+        <div class="why-row"><span class="num mono">03</span><div><h3>Campaign calendar</h3><p>No reckless updates on the eve of a major sale or a board demo.</p></div></div>
         <div class="why-row"><span class="num mono">04</span><div><h3>Honest ceiling</h3><p>If you need 24/7 global follow-the-sun, we will help you buy that rather than pretend a boutique agency is AWS.</p></div></div>
       </div>
     </div>
@@ -144,7 +144,7 @@
         </details>
         <details class="faq-item">
           <summary>What about Microsoft 365?</summary>
-          <p>Identity, MFA, offboarding, mailbox hygiene, and mail authentication aligned with the website domain so you look like one company in UAE B2B.</p>
+          <p>Identity, MFA, offboarding, mailbox hygiene, and mail authentication aligned with the website domain so you look like one company in B2B across our markets.</p>
         </details>
         <details class="faq-item">
           <summary>How do we start?</summary>

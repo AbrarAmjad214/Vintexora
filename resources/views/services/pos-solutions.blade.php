@@ -1,6 +1,6 @@
 @extends('layouts.service')
 
-@section('title', 'POS Solutions | UAE VAT, USA, UK & Canada | Ventixora')
+@section('title', 'POS Solutions | UAE, USA, UK & Canada | Ventixora')
 @section('description', 'Retail, restaurant, pharmacy and multi-store POS with tax-ready invoices, inventory, KDS, loyalty and accounting for operators in the UAE, USA, UK and Canada.')
 
 @section('content')
@@ -15,15 +15,15 @@
           <a href="{{ route('services.index') }}">Services</a><span class="sep">/</span>
           <span class="current">POS Solutions</span>
         </div>
-        <div class="eyebrow">POS Solutions · UAE</div>
-        <h1>Point of sale that survives a Friday rush — and an <span class="grad-text">FTA-minded invoice.</span></h1>
-        <p class="hero-sub">Retail, F&amp;B, pharmacy, grocery, salon, multi-store and cloud POS — with VAT-compliant POS at the centre, not as a checkbox on a demo laptop.</p>
+        <div class="eyebrow">POS Solutions · UAE · USA · UK · Canada</div>
+        <h1>Point of sale that survives a Friday rush — and an <span class="grad-text">tax-ready invoice.</span></h1>
+        <p class="hero-sub">Retail, F&amp;B, pharmacy, grocery, salon, multi-store and cloud POS — with tax-ready invoicing (VAT / sales tax by country) at the centre, not as a checkbox on a demo laptop.</p>
         <div class="hero-ctas">
           <a href="#audit" class="btn btn-primary">Scope My Till</a>
           <a href="#verticals" class="btn btn-ghost">See Verticals</a>
         </div>
         <div class="proof-strip">
-          <span class="proof-chip">VAT-compliant POS</span>
+          <span class="proof-chip">Tax-ready POS</span>
           <span class="proof-chip">Multi-store</span>
           <span class="proof-chip">KDS &amp; hardware</span>
         </div>
@@ -54,8 +54,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Retail POS</span><span>Restaurant &amp; Café</span><span>Pharmacy</span><span>Grocery</span><span>Supermarket</span><span>Salon</span><span>Fashion</span><span>Laundry</span><span>VAT invoices</span><span>KDS</span><span>Multi-store</span>
-      <span>Retail POS</span><span>Restaurant &amp; Café</span><span>Pharmacy</span><span>Grocery</span><span>Supermarket</span><span>Salon</span><span>Fashion</span><span>Laundry</span><span>VAT invoices</span><span>KDS</span><span>Multi-store</span>
+      <span>Retail POS</span><span>Restaurant &amp; Café</span><span>Pharmacy</span><span>Grocery</span><span>Supermarket</span><span>Salon</span><span>Fashion</span><span>Laundry</span><span>Tax invoices</span><span>KDS</span><span>Multi-store</span>
+      <span>Retail POS</span><span>Restaurant &amp; Café</span><span>Pharmacy</span><span>Grocery</span><span>Supermarket</span><span>Salon</span><span>Fashion</span><span>Laundry</span><span>Tax invoices</span><span>KDS</span><span>Multi-store</span>
     </div>
   </div>
 
@@ -64,8 +64,8 @@
       <div class="vat-strip reveal">
         <div class="vat-mark">VAT</div>
         <div>
-          <h3>VAT-compliant POS (UAE)</h3>
-          <p>Tax invoices, credit notes, and totals that match how UAE finance teams close the month. If your current till cannot explain a number to accounting, it is not done — even if the demo looked fast on a quiet Tuesday.</p>
+          <h3>Tax-ready POS (VAT / sales tax by country)</h3>
+          <p>Tax invoices, credit notes, and totals that match how finance teams close the month. Requirements are confirmed with your accountant for each country. If your current till cannot explain a number to accounting, it is not done — even if the demo looked fast on a quiet Tuesday.</p>
         </div>
       </div>
     </div>
@@ -75,7 +75,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">The counter is the business</div>
-        <h2>Choose a till for how you actually sell in the Emirates</h2>
+        <h2>Choose a till for how you actually sell</h2>
         <p>Start with the vertical, not the vendor logo. Custom POS software development is when the generics lie about your flow.</p>
       </div>
       <div class="vert-grid" data-stagger>
@@ -103,7 +103,7 @@
           <div>
             <div class="story-kicker">STAGE 01 · INVENTORY</div>
             <h3>Warehouse truth before the lane moves</h3>
-            <p>Receiving, transfers, counts, and the fight against “the stock is in Ahmed’s head”. Multi-branch so Dubai and Sharjah do not sell the last unit twice.</p>
+            <p>Receiving, transfers, counts, and the fight against “the stock is in Ahmed’s head”. Multi-branch so branches in different cities do not sell the last unit twice.</p>
           </div>
           <div class="story-visual">
             <div class="stock-rows">
@@ -118,7 +118,7 @@
           <div>
             <div class="story-kicker">STAGE 02 · BILLING</div>
             <h3>A receipt the guest accepts. An invoice finance accepts.</h3>
-            <p>Same ticket, two documents. VAT is not a theme setting. If the till cannot explain a number at month-end, it is not done.</p>
+            <p>Same ticket, two documents. Tax is not a theme setting. If the till cannot explain a number at month-end, it is not done.</p>
           </div>
           <div class="story-visual">
             <div class="csv-lines">
@@ -148,12 +148,12 @@
         <article class="story-panel">
           <div>
             <div class="story-kicker">STAGE 04 · LOYALTY</div>
-            <h3>Points on the same ticket as VAT</h3>
+            <h3>Points on the same ticket as tax</h3>
             <p>Loyalty that ignores tax math becomes an accounting problem. Accrue on the ticket finance already signed off.</p>
           </div>
           <div class="story-visual">
             <div class="points-ring"><span>720</span></div>
-            <p class="mono" style="text-align:center;font-size:11px;color:var(--muted);">PTS · TICKET 4410 · VAT-SAFE</p>
+            <p class="mono" style="text-align:center;font-size:11px;color:var(--muted);">PTS · TICKET 4410 · TAX-SAFE</p>
           </div>
         </article>
         <article class="story-panel">
@@ -168,7 +168,7 @@
               date,trn,net,vat,gross<br>
               24-08,4410,42.00,2.10,44.10<br>
               24-08,4411,90.00,4.50,94.50<br>
-              <em>status: matched · FTA-minded</em>
+              <em>status: matched · tax-ready</em>
             </div>
           </div>
         </article>
@@ -232,10 +232,10 @@
         <h2>POS as part of the growth stack — not a hardware catalogue</h2>
       </div>
       <div class="why-list reveal">
-        <div class="why-row"><span class="num mono">01</span><div><h3>Tax-first till</h3><p>VAT is a first-class object. Receipts and invoices must tell the same story.</p></div></div>
+        <div class="why-row"><span class="num mono">01</span><div><h3>Tax-first till</h3><p>Tax is a first-class object. Receipts and invoices must tell the same story.</p></div></div>
         <div class="why-row"><span class="num mono">02</span><div><h3>Floor speed</h3><p>Designed for the cashier under pressure, not the demo laptop in a quiet office.</p></div></div>
         <div class="why-row"><span class="num mono">03</span><div><h3>One catalogue</h3><p>Web, ads and POS share SKU truth. Overselling is a systems failure, not a busy day.</p></div></div>
-        <div class="why-row"><span class="num mono">04</span><div><h3>Configure vs custom</h3><p>If a mature UAE POS product fits, we say so. We are not here to rewrite software for sport.</p></div></div>
+        <div class="why-row"><span class="num mono">04</span><div><h3>Configure vs custom</h3><p>If a mature POS product fits, we say so. We are not here to rewrite software for sport.</p></div></div>
       </div>
     </div>
   </section>
@@ -249,7 +249,7 @@
             <tr><th></th><th class="hl">Ventixora POS practice</th><th>Generic till + leftover plugins</th></tr>
           </thead>
           <tbody>
-            <tr><td>VAT</td><td class="hl">Invoice + receipt tell the same story</td><td>Theme setting, hoped for</td></tr>
+            <tr><td>Tax</td><td class="hl">Invoice + receipt tell the same story</td><td>Theme setting, hoped for</td></tr>
             <tr><td>Catalogue</td><td class="hl">Shared with web and ads</td><td>Second stock file in a spreadsheet</td></tr>
             <tr><td>KDS / online</td><td class="hl">One menu the pass can cook</td><td>Parallel menus, Friday chaos</td></tr>
             <tr><td>Go-live</td><td class="hl">Floor training, scheduled window</td><td>Heroic all-nighter</td></tr>
@@ -269,10 +269,10 @@
       <div class="reveal">
         <details class="faq-item" open>
           <summary>Do you always build custom POS?</summary>
-          <p>No. If a mature UAE product fits your vertical, VAT and multi-store logic, we will say configure. Custom POS software development is the honest path when those generics lie about your flow.</p>
+          <p>No. If a mature product fits your vertical, tax rules and multi-store logic, we will say configure. Custom POS software development is the honest path when those generics lie about your flow.</p>
         </details>
         <details class="faq-item">
-          <summary>Can one system cover Dubai and Sharjah branches?</summary>
+          <summary>Can one system cover branches in different cities or countries?</summary>
           <p>Yes — multi-branch / multi-store POS with one catalogue truth so you do not oversell. Cloud views for owners on the road, with a fallback when Wi-Fi dies in a basement.</p>
         </details>
         <details class="faq-item">
@@ -281,10 +281,10 @@
         </details>
         <details class="faq-item">
           <summary>What should we bring to a scoping call?</summary>
-          <p>A video of a real transaction, a sample tax invoice, hardware already on the counter, branch count, Arabic receipt needs, and whether online ordering is a promise already made on Instagram.</p>
+          <p>A video of a real transaction, a sample tax invoice, hardware already on the counter, branch count, receipt language needs (Arabic, French or English), and whether online ordering is a promise already made on Instagram.</p>
         </details>
         <details class="faq-item">
-          <summary>Is VAT really non-negotiable?</summary>
+          <summary>Is tax handling really non-negotiable?</summary>
           <p>Yes. If finance cannot close, the till is not done — even if cashiers liked the demo.</p>
         </details>
       </div>

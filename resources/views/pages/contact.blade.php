@@ -14,7 +14,7 @@
           <a href="{{ url('/') }}">Ventixora</a><span class="sep">/</span>
           <span class="current">Contact</span>
         </div>
-        <div class="eyebrow">Contact · UAE</div>
+        <div class="eyebrow">Contact · UAE · USA · UK · Canada</div>
         <h1>Send the leak. We will tell you what to keep, kill, and rebuild.</h1>
         <p class="hero-sub">A growth audit in 48 hours. No lock-in pitch. The form is below — same form as every other page, so you always know where to write.</p>
       </div>
@@ -26,7 +26,7 @@
       <div class="card-grid">
         <div class="feat-card reveal"><h3>What happens next</h3><p>We read the form, open the URL if you have one, and reply on email or WhatsApp with a sequence — not a 20-slide deck.</p></div>
         <div class="feat-card reveal"><h3>Best things to send</h3><p>Website or store URL. Ad account if spend is the leak. A tax invoice if POS is the leak. The three loops that hurt this month if automation is the leak.</p></div>
-        <div class="feat-card reveal"><h3>Hours &amp; coverage</h3><p>UAE business days. Dubai, Abu Dhabi, Sharjah and the Northern Emirates. We will say if a request is outside our ceiling.</p></div>
+        <div class="feat-card reveal"><h3>Hours &amp; coverage</h3><p>We reply on business days across UAE, UK, US and Canadian time zones, and agree overlap hours for projects. We will say if a request is outside our ceiling.</p></div>
       </div>
     </div>
   </section>

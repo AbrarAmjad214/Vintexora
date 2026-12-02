@@ -16,7 +16,7 @@
         </div>
         <div class="eyebrow">UAE · USA · UK · Canada</div>
         <h1>One growth stack. Four markets that actually buy online.</h1>
-        <p class="hero-sub">We are UAE-based and work with operators in the United States, United Kingdom and Canada — same team for web, store, till, ads and automation, with local tax, payments and search behaviour built in.</p>
+        <p class="hero-sub">We are UAE-based and work with operators across the UAE, United States, United Kingdom and Canada — same team for web, store, till, ads and automation, with local tax, payments and search behaviour built in.</p>
         <div class="hero-ctas">
           <a href="{{ route('contact') }}" class="btn btn-primary">Get a Free Growth Audit</a>
           <a href="{{ route('services.index') }}" class="btn btn-ghost">See all services</a>
@@ -60,12 +60,12 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">What we ship</div>
-        <h2>The same nine divisions, staffed for these countries</h2>
+        <h2>The same fifteen divisions, staffed for these countries</h2>
       </div>
       <div class="div-grid reveal">
-        @foreach ($services as $item)
+        @foreach (array_merge($services, config('catalog.more_services')) as $item)
           <a class="div-card" href="{{ route('services.show', $item['slug']) }}">
-            <small>{{ $item['code'] }}</small>
+            <small>{{ $item['code'] ?? $item['tag'] }}</small>
             <h3>{{ $item['title'] }}</h3>
             <p>{{ $item['short'] }}</p>
           </a>
